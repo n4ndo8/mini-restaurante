@@ -1,0 +1,47 @@
+
+body {
+    margin: 20px;
+    background-color: #fff;
+    color: #333;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+h1, h2, h3 {
+    color: #d35400;
+}
+
+table {
+    border-collapse: collapse;
+    width: 100%;
+    max-width: 700px;
+    margin-bottom: 20px;
+}
+
+th, td {
+    border: 1px solid #d35400;
+    padding: 8px;
+    text-align: left;
+}
+
+th {
+    background-color: #f39c12;
+    color: white;
+}
+
+ul, ol {
+    max-width: 500px;
+}
+
+nav {
+    margin-bottom: 20px;
+}
+
+nav a {
+    color: #d35400;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
